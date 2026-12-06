@@ -1,5 +1,7 @@
 # Central Superstore — SQL Business Analytics
 
+[![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC292B?logo=microsoftsqlserver)](https://www.microsoft.com/sql-server)
+
 ## Project Overview
 
 An advanced SQL Server data warehouse and business analytics project built using the Central Superstore dataset.
