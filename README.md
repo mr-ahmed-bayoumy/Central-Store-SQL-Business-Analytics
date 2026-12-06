@@ -1,5 +1,6 @@
 # Central Superstore — SQL Business Analytics
 
+[![Microsoft Excel](https://img.shields.io/badge/Spreadsheet-Microsoft%20Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC292B?logo=microsoftsqlserver)](https://www.microsoft.com/sql-server)
 
 ## Project Overview
