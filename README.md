@@ -150,3 +150,8 @@ The analysis can support business decisions related to:
 ## Project Skills Demonstrated
 
 **SQL | Data Warehousing | Star Schema | Data Modeling | Business Analytics | KPI Analysis | Customer Analysis | Product Analysis | Profitability Analysis**
+
+---
+## Author
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
